@@ -25,8 +25,3 @@ A smart education management platform.
 - Learn Django
 - Contribute to Open Source
 
-## Connect
-
-LinkedIn
-Portfolio
-Email

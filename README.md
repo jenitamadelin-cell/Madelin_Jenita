@@ -1,27 +1,42 @@
-# Hi 👋 I'm Madelin Jenita
+# Madelin Jenita M. | Personal Portfolio
 
-🎓 Electronics and Communication Engineering (ECE) Student
-🌱 Currently learning Flask, SQL, JavaScript and REST APIs
+Welcome to my personal portfolio! 👋
 
-## Skills
+I am **Madelin Jenita M.**, a second-year Electronics and Communication Engineering student at VSB Engineering College, passionate about exploring technology, electronics, and software development.
+
+This portfolio showcases my academic journey, technical skills, projects, and achievements.
+
+## 🌐 Live Portfolio
+
+🔗 https://madelin-jenita-portfolio.vercel.app/
+
+## 👩‍💻 About Me
+
+- 🎓 Electronics and Communication Engineering Student
+- 🏫 VSB Engineering College
+- 💡 Interested in Electronics, Technology & Software Development
+- 🚀 Exploring new technologies and building projects
+
+## 🛠️ Technologies Used
 
 - HTML5
 - CSS3
 - JavaScript
-- Python
-- Flask
-- SQLite
-- Git & GitHub
 
-## Current Project
+## 📂 Portfolio Sections
 
-🚀 EduSync
-A smart education management platform.
+- About Me
+- Technical Skills
+- Projects
+- Achievements
+- Education
+- Contact Information
 
-## Goals 2026
+## 🔗 Connect With Me
 
-- Build 10 Full Stack Projects
-- Learn React
-- Learn Django
-- Contribute to Open Source
+- **GitHub:** https://github.com/jenitamadelin-cell
+- **LinkedIn:** https://www.linkedin.com/in/madelin-jenita-0690283aa/
 
+---
+
+⭐ Thank you for visiting my portfolio repository!
